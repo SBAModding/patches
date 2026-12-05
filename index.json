@@ -6,6 +6,16 @@
       "name": "Super Bear Adventure",
       "patches": [
         {
+          "id": "game-patch",
+          "name": "Game patch",
+          "patchVersion": 1,
+          "gameVersion": "13.0.12",
+          "gameHash": "0d1154d86c37d2167b279656cb53779a81ad47789cac28d6d3a8d3586b227504",
+          "url": "https://raw.githubusercontent.com/SBAModding/patches/main/patches/com.Earthkwak.Platformer/13.0.12/game-patch-v1.zip",
+          "sha256": "7030a062851692d83afa643a0e024d95b2a2efe71a2532424b1581981f99b51f",
+          "size": 44646861
+        },
+        {
           "id": "pairip-removal",
           "name": "Pairip removal",
           "patchVersion": 1,
